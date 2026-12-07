@@ -1,15 +1,11 @@
-/* Monitoring Activities — pengaturan Firebase
-   Simpan file ini dengan nama: config.js (huruf kecil semua),
-   sejajar dengan index.html. Ganti bagian ISI_... dengan nilai dari
-   Firebase Console > Project settings > Your apps > SDK setup and configuration > Config. */
 window.APP_CONFIG = {
   firebase: {
-    apiKey: "ISI_API_KEY",
+    apiKey: "AIzaSyCSA9aQpbi5xjRhfj3UmM2IbGNWO74Cygg",
     authDomain: "monitoring-activities-851ba.firebaseapp.com",
     projectId: "monitoring-activities-851ba",
-    storageBucket: "ISI_STORAGE_BUCKET",
-    messagingSenderId: "ISI_MESSAGING_SENDER_ID",
-    appId: "ISI_APP_ID"
+    storageBucket: "monitoring-activities-851ba.firebasestorage.app",
+    messagingSenderId: "57272011161",
+    appId: "1:57272011161:web:0f29d4eb467b506c2fab08"
   },
-  ownerEmail: "ISI_EMAIL_OWNER@gmail.com"
+  ownerEmail: "jakapratamaa27@gmail.com"
 };
